@@ -1,0 +1,120 @@
+/* Shared by both static policy pages. */
+:root {
+  color-scheme: light dark;
+  --page: #f4f7fa;
+  --paper: #fff;
+  --ink: #172c3c;
+  --body: #354957;
+  --muted: #526777;
+  --line: #dce5ec;
+  --accent: #096858;
+  --tint: #e8f6f1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #050f1a;
+    --paper: #0c1b2a;
+    --ink: #f1f6fc;
+    --body: #cad7e4;
+    --muted: #9fb5c7;
+    --line: #2a3e50;
+    --accent: #9df4d2;
+    --tint: #12352f;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 51rem;
+  padding: 0 1.25rem 3rem;
+  background: var(--page);
+  color: var(--body);
+  font: 1rem/1.7 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+header, .brand, nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+header {
+  justify-content: space-between;
+  gap: .75rem;
+  padding: 1.25rem 0;
+}
+.brand {
+  gap: .5rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.brand svg { color: var(--accent); }
+nav {
+  padding: 3px;
+  gap: 2px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 1.15rem;
+}
+a { color: var(--accent); text-underline-offset: .18em; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+nav a {
+  color: var(--body);
+  text-decoration: none;
+  padding: .65rem .9rem;
+  min-height: 44px;
+  border-radius: .95rem;
+  font-size: .9rem;
+  line-height: 1.55;
+}
+nav a[aria-current] {
+  background: var(--tint);
+  color: var(--accent);
+  font-weight: 700;
+}
+nav a:hover { text-decoration: underline; }
+[data-reset] {
+  margin: -.75rem 0 .5rem;
+  font-size: .9rem;
+  text-align: end;
+}
+[data-reset] a { display: inline-block; padding: .65rem 0; min-height: 44px; }
+
+main {
+  padding: clamp(1.25rem, 5vw, 3rem);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+}
+h1, h2, strong { color: var(--ink); }
+h1 { margin: 0; line-height: 1.2; font-size: clamp(1.9rem, 6vw, 2.6rem); }
+.meta, footer { color: var(--muted); font-size: .92rem; }
+.meta { margin: .6rem 0 1.75rem; }
+h2 {
+  margin: 2rem 0 .75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  line-height: 1.4;
+  font-size: 1.23rem;
+}
+p { margin: .75rem 0; }
+ul { padding-left: 1.35rem; }
+li { margin: .25rem 0; }
+li::marker { color: var(--accent); }
+.note {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background: var(--tint);
+  border-radius: .85rem;
+  font-size: .95rem;
+}
+footer { padding-top: 1.25rem; text-align: center; }
+@media (max-width: 32rem) {
+  body { padding: 0 .75rem 1.75rem; }
+  header { padding: 1rem .25rem; }
+  nav a { padding-inline: .7rem; }
+  [data-reset] { text-align: start; margin-left: .25rem; }
+}
