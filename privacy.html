@@ -31,35 +31,33 @@
   </div>
   <main>
     <h1>Privacy Policy</h1>
-    <div class="meta">Last updated on <time datetime="2026-12-28">Dec 28, 2026</time></div>
+    <div class="meta">Last updated on <time datetime="2026-12-31">December 31, 2026</time></div>
 
     <p>
-      OrbitDose (“the App”) is a local medication reminder and logging app designed
-      for long-term or ongoing medication plans.
+      OrbitDose helps you schedule medication reminders and record doses without an account.
+      Your plans and medication history are stored on your device. SodaOrbit Studio, the
+      developer of OrbitDose, cannot access or delete those records remotely.
     </p>
+    <p><a href="#retention-and-deletion">How long records are kept and how to delete them</a></p>
 
-    <p>
-      This Privacy Policy explains how the App handles your information.
-    </p>
-
-    <h2 id="section-1">1. Information the App stores</h2>
-    <p>
-      The App may store the following information <strong>locally on your device</strong>:
-    </p>
+    <h2 id="section-1">1. What OrbitDose uses and why</h2>
+    <p>Your medication information can reveal sensitive details about your health. OrbitDose uses it on your device to provide the features you choose.</p>
     <ul>
-      <li>Medication plans</li>
-      <li>Reminder times</li>
-      <li>Medication logs and history</li>
-      <li>Related app settings needed for reminders and app behavior</li>
+      <li>Medication names, forms, doses, dates and schedules determine what appears in your plan and reminders.</li>
+      <li>Your history shows doses you mark as taken or skipped and any recorded intake times. If you set a post-dose wait time, OrbitDose uses it for the countdown.</li>
+      <li>Reminder settings, plan identifiers, scheduled times and notification status help OrbitDose schedule reminders and avoid repeats. The app uses your device’s clock and time zone to show doses on the right day.</li>
     </ul>
     <p>
-      This information is used to provide the App’s core reminder and logging features.
+      OrbitDose processes these records locally for reminders and logging. It does not
+      send them to SodaOrbit Studio or share them with third parties for these features.
+      We do not sell your records or use them for advertising. The app has no advertising,
+      analytics or third-party crash reporting tools.
     </p>
 
     <h2 id="section-2">2. Local storage, backups and phone transfers</h2>
     <p>
-      OrbitDose stores your medication plans and history on your device.
-      The App has no cloud sync or restore feature.
+      OrbitDose keeps its database in private app storage protected by Android’s access controls.
+      It has no cloud sync or restore feature. Use a screen lock to help protect your records.
     </p>
     <p>
       <strong>Keep a separate, secure record of anything you need.</strong>
@@ -69,108 +67,114 @@
     </p>
     <p>
       Versions with the <strong>Protect your records</strong> notice under
-      About → Privacy &amp; Data ask Android to exclude OrbitDose data from
+      About OrbitDose → Privacy &amp; Data ask Android to exclude OrbitDose data from
       cloud backups and automatic transfers to another phone. Earlier versions
       may allow Android to back up or transfer this data, depending on your
       device and settings.
     </p>
     <p>
-      Some manufacturers’ transfer tools may work differently. Updating OrbitDose
-      does not guarantee that earlier backups have been deleted.
+      Some manufacturers’ transfer tools may work differently. Earlier backups and copies
+      on other devices may remain after an update or local deletion. Manage those copies
+      separately through the relevant service or device.
     </p>
 
-    <h2 id="section-3">3. Data collection and sharing</h2>
+    <h2 id="section-3"><span id="retention-and-deletion">3. Data retention and deletion</span></h2>
     <p>
-      The developer does <strong>not</strong> currently collect, transmit, sell, or share
-      your medication plans or logs with external servers as part of the App’s core functionality.
+      OrbitDose keeps each plan and its medication history on your device until you delete
+      the plan or remove the app’s data. Records do not expire automatically. Changing the date
+      range in History only changes what you see.
     </p>
     <p>
-      If this changes in a future version, this Privacy Policy will be updated accordingly.
+      In version 1.1.0, tap <strong>OrbitDose</strong> on Home to open
+      <strong>My medication plans</strong>, then open the menu for a listed plan.
+      Available actions depend on the plan and app version.
     </p>
+    <ul>
+      <li><strong>Stop plan</strong> ends future scheduled doses and reminders. OrbitDose retains the plan. Its Taken and Skipped records stay in History. The plan leaves the active list, so you can no longer delete it from that list. Stopping cannot be undone.</li>
+      <li>When you choose <strong>Delete plan</strong> or <strong>Delete</strong>, OrbitDose asks you to confirm. If you confirm, OrbitDose permanently deletes the plan, its schedule and all associated Taken and Skipped records, including those in History. This cannot be undone.</li>
+    </ul>
+    <p>
+      You cannot delete individual entries from History. Some reminder details, such as
+      the plan ID and scheduled time of a dismissed reminder, may remain on the device
+      after you delete a plan.
+    </p>
+    <div class="note">
+      <strong>To remove all local OrbitDose data</strong>, including stopped plans, history,
+      settings and remaining reminder details, open Android Settings → Apps → OrbitDose →
+      Storage and choose <strong>Clear storage</strong> or <strong>Clear data</strong>.
+      You can also uninstall OrbitDose. Menu names vary by device. Clearing the cache
+      alone leaves your records in place.
+    </div>
 
-    <h2 id="section-4">4. Permissions</h2>
+    <h2 id="section-4">4. Permissions and notification privacy</h2>
     <p>
-      The App may request the following permission:
-    </p>
-    <p><strong>Notification permission</strong></p>
-    <p>
-      Notification permission is used to deliver medication reminders.
+      OrbitDose uses Android notifications for reminders. On Android 13 and later,
+      the app may ask for notification permission. Blocking notifications prevents
+      alerts. You can still view plans and record doses.
     </p>
     <p>
-      Without notification permission, reminder functionality may be limited or unavailable.
+      Reminders can show a medication name, dose, scheduled date and time, with actions
+      to record a dose as taken or skipped. Depending on your settings, these details
+      may appear on the lock screen or remain in Android’s notification history.
+      Deleting a plan does not clear Android’s notification history. Check Android settings
+      for options to hide sensitive lock screen content and manage notification history.
+    </p>
+    <p>
+      OrbitDose uses Android’s WorkManager library to run reminder tasks and reschedule
+      them after a restart. Its system permissions allow it to check network status.
+      OrbitDose does not need an internet connection to manage your plans or reminders.
     </p>
 
     <h2 id="section-5">5. Reminder reliability and device settings</h2>
     <p>
-      Reminder delivery may be affected by device settings, battery optimization,
-      background restrictions, or manufacturer-specific power management policies.
-    </p>
-    <p>
       Turn on reminders in your plan and allow notifications from OrbitDose.
       Check the medication reminder channel, sounds and pop-ups in notification
-      settings. Keep the default battery and background settings. Android may
-      delay reminders.
+      settings. Keep the default battery and background settings. Android or your
+      device manufacturer’s power management may delay reminders.
     </p>
 
-    <h2 id="section-6">6. Third-party services</h2>
+    <h2 id="section-6">6. Website and support email</h2>
     <p>
-      The App does not currently require an account to use its core features.
+      If you open a web or email link in OrbitDose, the app passes the web address
+      or support email address to your browser or email app. It does not attach
+      medication records.
     </p>
     <p>
-      If the App uses third-party services, SDKs, analytics, or crash reporting tools
-      in the future, this Privacy Policy will be updated to reflect those changes.
+      GitHub Pages hosts this policy. GitHub logs visitors’ IP addresses for security.
+      See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.
+      This site follows your browser language by default. If you choose a language,
+      the site saves that preference in your browser when available. Select
+      <strong>Use browser language</strong> to clear it.
     </p>
     <p>
-      This website uses your browser’s language by default. If you choose a
-      language, the site saves that preference in your browser when available.
-      Select <strong>Use browser language</strong> to clear the preference.
+      If you email us, we receive your email address, message and any attachments you
+      send so we can respond. Please avoid sending sensitive health information.
+      Clearing app data does not delete email correspondence. You can
+      <a href="#section-10">contact us</a> to request deletion of our copies of your messages.
     </p>
 
     <h2 id="section-7">7. Children</h2>
-    <p>
-      The App is not specifically directed to children.
-    </p>
+    <p>OrbitDose is not specifically directed to children.</p>
 
     <h2 id="section-8">8. Medical disclaimer</h2>
     <p>
-      The App is <strong>not a medical device</strong> and does not diagnose, treat,
-      cure, or prevent any medical condition.
+      OrbitDose is <strong>not a medical device</strong> and does not diagnose, treat,
+      cure, or prevent any medical condition. It is intended only for medication
+      reminders, routine support and logging.
     </p>
     <p>
-      The App is intended only for medication reminders, routine support, and logging.
-    </p>
-    <p>
-      For dose changes, missed doses, medication timing, lab interpretation, or treatment
-      decisions, consult a qualified healthcare professional.
+      Consult a qualified healthcare professional for medical advice, diagnosis or
+      treatment, including questions about missed doses, timing or changes to your dose.
     </p>
 
     <h2 id="section-9">9. Changes to this Privacy Policy</h2>
-    <p>
-      This Privacy Policy may be updated from time to time.
-      Any updates will be reflected by revising the “Last updated” date above.
-    </p>
+    <p>We may update this policy as our practices change. The date at the top shows when it was last revised.</p>
 
     <h2 id="section-10">10. Contact</h2>
-    <p>
-      OrbitDose is developed and maintained by SodaOrbit Studio.
+    <p>For privacy questions or requests, email SodaOrbit Studio at
+      <a href="mailto:orbitdose.support@gmail.com">orbitdose.support@gmail.com</a>.
     </p>
-    <p>
-      If you have questions about this Privacy Policy, you may contact:
-    </p>
-    <p>
-      <strong>Email:</strong>
-      <a href="mailto:orbitdose.support@gmail.com">orbitdose.support@gmail.com</a><br />
-      <strong>GitHub:</strong>
-      <a href="https://github.com/Sulifu" target="_blank" rel="noopener noreferrer">
-        https://github.com/Sulifu
-      </a>
-    </p>
-
-    <div class="note">
-      This page is intended to provide a clear summary of how the App currently handles
-      privacy and local data storage. If the App’s data practices change in a future version,
-      this policy should be updated before release.
-    </div>
+    <p><a href="https://github.com/Sulifu" target="_blank" rel="noopener noreferrer">Developer profile on GitHub</a></p>
   </main>
   <footer>© 2026 SodaOrbit Studio</footer>
 </body>
